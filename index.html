@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Is There a Seahorse Emoji? 🐴‍☠️</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">Is There a Seahorse Emoji?</h1>
+            <p class="subtitle">The truth might surprise you...</p>
+        </header>
+
+        <main class="main-content">
+            <div class="emoji-display">
+                <div class="emoji-placeholder">🐴‍☠️</div>
+                <p class="emoji-caption">This is NOT a seahorse emoji!</p>
+            </div>
+
+            <div class="answer-section">
+                <h2 class="answer-title">NO, THERE ISN'T ONE!</h2>
+                <p class="answer-text">
+                    Despite having emojis for everything from 🦖 (T-Rex) to 🧟‍♂️ (Zombie), 
+                    Unicode somehow forgot our seahorse friends. Let's fix that!
+                </p>
+            </div>
+
+            <div class="three-container">
+                <canvas id="seahorse-canvas"></canvas>
+                <p class="canvas-caption">Meet Coral - our custom 3D seahorse!</p>
+            </div>
+
+            <div class="controls">
+                <button id="animate-btn" class="control-btn">Animate Coral</button>
+                <button id="color-btn" class="control-btn">Change Color</button>
+                <button id="bubble-btn" class="control-btn">Add Bubbles</button>
+            </div>
+
+            <div class="petition">
+                <h3>Join the Movement!</h3>
+                <p>Sign our petition to get a real seahorse emoji added to Unicode!</p>
+                <div class="petition-counter">
+                    <span id="signature-count">2,847</span> signatures
+                </div>
+                <button id="sign-btn" class="sign-btn">🖊️ Sign Petition</button>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Made with 💙 for seahorse enthusiasts everywhere</p>
+        </footer>
+    </div>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.158.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.158.0/examples/jsm/"
+            }
+        }
+    </script>
+    <script type="module" src="main.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+
